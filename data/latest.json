@@ -1,0 +1,13 @@
+{
+  "version": 3,
+  "publishedAt": "2026-12-25T09:07:48Z",
+  "sha256": "7c2ca5af68cba38740229a153abc9066ef73022643b3c02e649d88623787f43a",
+  "url": "cameras/v3.json",
+  "sources": {
+    "corridors": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/ApprovedLocations_04012026_view/FeatureServer/0",
+    "status": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/CameraSystem_120126/FeatureServer/0",
+    "cameras": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/CameraLocations_09302026/FeatureServer/0",
+    "longBeach": "https://longbeach.gov/pw/projects/automated-speed-enforcement-system",
+    "glendale": "https://www.glendaleca.gov/government/departments/public-works/projects/current/glendale-speed-safety-program-ab-645"
+  }
+}
