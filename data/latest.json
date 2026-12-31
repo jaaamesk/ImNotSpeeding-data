@@ -1,8 +1,8 @@
 {
-  "version": 8,
-  "publishedAt": "2026-12-30T18:00:08Z",
-  "sha256": "3e43796284b3e45f9f693d86c8327f643e96481d0d4402a3f15e871f77726b19",
-  "url": "cameras/v8.json",
+  "version": "1.0",
+  "publishedAt": "2026-12-31T04:44:48Z",
+  "sha256": "fa361c55d2187b6ed917bb3c0bd1d2bacf5e4efc9580893ebf76cabee0ecfd0e",
+  "url": "cameras/v1.0.json",
   "sources": {
     "corridors": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/ApprovedLocations_04012026_view/FeatureServer/0",
     "status": "https://services.arcgis.com/G3nmNsarwQblLhip/arcgis/rest/services/CameraSystem_120126/FeatureServer/0",
